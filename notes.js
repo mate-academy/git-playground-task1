@@ -6,6 +6,7 @@ const [command, ...rest] = process.argv.slice(2);
 
 function main() {
   switch (command) {
+    // Add a new note
     case "add": {
       const text = rest.join(" ").trim();
       if (!text) {
@@ -17,12 +18,12 @@ function main() {
       break;
     }
     case "list": {
-      const notes = store.all();
-      if (notes.length === 0) {
+      const listOfNotes = store.all();
+      if (listOfNotes.length === 0) {
         console.log("No notes yet. Add one with: notes add <text>");
         return;
       }
-      for (const note of notes) {
+      for (const note of listOfNotes) {
         console.log(`#${note.id}  ${note.text}`);
       }
       break;

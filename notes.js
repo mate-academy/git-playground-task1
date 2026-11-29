@@ -38,7 +38,6 @@ function main() {
     }
     default:
       console.log("Commands: add <text> | list | delete <id>");
-      // Cannot find any code related to the session timeout
       console.log(`(Session locks after ${config.SESSION_TIMEOUT_MINUTES} minutes of inactivity.)`);
   }
 }

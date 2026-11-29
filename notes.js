@@ -6,6 +6,7 @@ const [command, ...rest] = process.argv.slice(2);
 
 function main() {
   switch (command) {
+    // Add a new note
     case "add": {
       const text = rest.join(" ").trim();
       if (!text) {
@@ -16,6 +17,7 @@ function main() {
       console.log(`Added note #${note.id}: ${note.text}`);
       break;
     }
+    // List all notes
     case "list": {
       const notes = store.all();
       if (notes.length === 0) {
@@ -27,6 +29,7 @@ function main() {
       }
       break;
     }
+    // Delete a note at a specified index
     case "delete": {
       const id = Number(rest[0]);
       const ok = store.remove(id);
@@ -35,6 +38,7 @@ function main() {
     }
     default:
       console.log("Commands: add <text> | list | delete <id>");
+      // Cannot find any code related to the session timeout
       console.log(`(Session locks after ${config.SESSION_TIMEOUT_MINUTES} minutes of inactivity.)`);
   }
 }

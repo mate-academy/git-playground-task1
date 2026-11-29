@@ -4,6 +4,7 @@ const config = require("./lib/config");
 
 const [command, ...rest] = process.argv.slice(2);
 
+// main
 function main() {
   switch (command) {
     case "add": {

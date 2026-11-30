@@ -1,6 +1,5 @@
 #!/usr/bin/env node
 const store = require("./lib/store");
-const config = require("./lib/config");
 
 const [command, ...rest] = process.argv.slice(2);
 
@@ -35,8 +34,12 @@ function main() {
     }
     default:
       console.log("Commands: add <text> | list | delete <id>");
-      console.log(`(Session locks after ${config.SESSION_TIMEOUT_MINUTES} minutes of inactivity.)`);
   }
 }
 
-main();
+try {
+  main();
+} catch (err) {
+  console.error(`Error: ${err.message}`);
+  process.exitCode = 1;
+}

@@ -29,3 +29,18 @@ Once you've decided on the notes.js fix, I can commit notes.md on a read-repo br
 Brewed for 8s · done 11:52 AM
 
 # Claude caught all changes and identified the one that would create problems
+
+
+## Claude's summary
+
+I changed two existing files and created one new one:
+
+- `README.md`: appended a blank line and `Here is a new change to the file` at the end. Harmless documentation change.
+- `notes.js`: appended a blank line and the plain-English line `Is it OK to add something to this file down here?` after `main();`. This is unintended: it is not valid JavaScript, so `node notes.js` crashes with `SyntaxError: Unexpected identifier 'it'`.
+- `notes.md`: new file containing this prediction.
+
+Flagged as unintended: the `notes.js` edit, because it breaks the app.
+
+## Did Claude catch the stray change?
+
+Yes. Claude found both edits and flagged the `notes.js` one as unintended because it breaks the app. It found no third change beyond the two you predicted.

@@ -40,3 +40,7 @@ function main() {
 }
 
 main();
+function formatTitle(title) {
+  return title.trim().toUpperCase();
+}
+

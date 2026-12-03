@@ -4,6 +4,10 @@ const config = require("./lib/config");
 
 const [command, ...rest] = process.argv.slice(2);
 
+function countNotes(notes) {
+  return notes.length;
+}
+
 function main() {
   switch (command) {
     case "add": {
@@ -25,12 +29,13 @@ function main() {
       for (const note of notes) {
         console.log(`#${note.id}  ${note.text}`);
       }
+      console.log(`(${countNotes(notes)} notes)`);
       break;
     }
     case "delete": {
       const id = Number(rest[0]);
       const ok = store.remove(id);
-      console.log(ok ? `Deleted note #${id}` : `No note #${id} found`);
+      console.log(ok ? `Deleted note #${id}!` : `No note #${id} found`);
       break;
     }
     default:

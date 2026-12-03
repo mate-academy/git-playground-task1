@@ -25,3 +25,7 @@ Things that look unintended
 - NOTES.md is a scratch file and probably shouldn't be committed unless you want it in the repo.
 
 I haven't changed anything or run the code. Do you want me to fix countNotes(), correct the typo, and drop the unrelated edits?
+
+## Did it catch the stray change?
+
+Yes, Claude correctly catch all changes in the project such as new comments and rename of variables. Also check a new function countNotes() and indicated why this function doesn't work.

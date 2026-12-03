@@ -16,6 +16,6 @@ countNotes is never used. It isn't exported and nothing calls it, and it sits be
 NOTES.md won't pass the submission check yet
 scripts/check.js looks for a lowercase notes.md and fails if the file is empty. CI runs on Linux, where file names are case-sensitive, so NOTES.md counts as missing there. It passes on your Windows machine only because Windows ignores case. Rename it with git mv -f NOTES.md notes.md, or delete and recreate it. Then add your prediction and this summary.
 
-I haven't changed or committed anything. When you're ready, tell me to commit on read-repo and push.
+Only notes.md was committed on read-repo and pushed. The changes to lib/config.js, lib/store.js and notes.js were left uncommitted.
 
 Claude caught the stray change in lib/config.js

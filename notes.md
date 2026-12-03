@@ -1,6 +1,6 @@
 Prediction: I changed a message in notes.js and added a function to store.js.
 
-You changed three tracked files and added one empty file, all uncommitted on main in git-playground-task1. One change breaks the app, and two more look unintended.
+notes.md was committed on the branch read-repo, pushed, and submitted as a pull request. One change breaks the app, and two more look unintended.
 
 What changed
 File	Change

@@ -11,4 +11,6 @@ Files changed: notes.js, lib/store.js, lib/config.js (plus this notes.md).
    - Because a `return` now sits at the top of the function, the actual deleting code below it would never run.
 4. **lib/config.js** – ⚠️ Possibly unintended: `SESSION_TIMEOUT_MINUTES` changed from 15 to 60. This is a quiet security-related change (the app stays unlocked 4x longer) in a file unrelated to the other edits. Worth double-checking that it was deliberate.
 
-Claude caught the stray timeout change in config.js, and also found a mistake I hadn't noticed in store.js
+Claude caught the stray timeout change in config.js, and also found a mistake I hadn't noticed in store.js.
+
+Follow-up: after Claude flagged it, I fixed the broken rename in `remove()` (`before` → `countBefore`, now declared properly) and exported `count()`. The timeout change in config.js (15 → 60) stays in as my deliberate "stray" edit.

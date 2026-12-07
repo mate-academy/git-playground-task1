@@ -33,7 +33,7 @@ function main() {
       console.log(ok ? `Deleted note #${id}` : `No note #${id} found`);
       break;
     }
-    case "del_all": {
+    case "del_allxxxxxxxxxxx": {
       const notes = store.remove_all();
       break;
     }
@@ -44,5 +44,4 @@ function main() {
   }
 }
 
-ddddddddddddddddd 
 main();

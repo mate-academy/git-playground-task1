@@ -25,3 +25,4 @@ If that change was a mistake, git restore lib/config.js undoes it; tell me and I
 Claude caught the stray change regarding configuration edit:
 config.js has a change I (Claude) didn't make, and it looks unintended:
 
+

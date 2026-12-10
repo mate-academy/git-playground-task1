@@ -14,3 +14,5 @@ Possibly unintended:
 
 ## Did it catch the stray change?
 Yes. Claude flagged the SESSION_TIMEOUT_MINUTES change in lib/config.js as the main possibly unintended change, which I had left out of my prediction. It also noticed the variable rename I forgot to mention.
+## Pull request
+https://github.com/mate-academy/git-playground-task1/pull/570

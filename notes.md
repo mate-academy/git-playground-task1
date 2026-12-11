@@ -10,3 +10,5 @@ Ada 3 baris yang berubah di 2 file, dan semuanya terlihat tidak disengaja:
 
 Penilaian saya: claude berhasil menemukan 3 perubahan yang saya letakkan di 3 baris secara acak
 
+
+Link PR: https://github.com/mate-academy/git-playground-task1/pull/571

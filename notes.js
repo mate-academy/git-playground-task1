@@ -13,16 +13,16 @@ function main() {
         return;
       }
       const note = store.add(text);
-      console.log(`Added note #${note.id}: ${note.text}`);
+      console.log(`Note saved #${note.id}: ${note.text}`);
       break;
     }
     case "list": {
-      const notes = store.all();
-      if (notes.length === 0) {
+      const noallNotes = store.all();
+      if (allNotes.length === 0) {
         console.log("No notes yet. Add one with: notes add <text>");
         return;
       }
-      for (const note of notes) {
+      for (const note of allNotes) {
         console.log(`#${note.id}  ${note.text}`);
       }
       break;
@@ -40,3 +40,6 @@ function main() {
 }
 
 main();
+function greetUser() {
+  return "Welcome to Notes!";
+}

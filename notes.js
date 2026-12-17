@@ -1,4 +1,6 @@
 #!/usr/bin/env node
+//Username : samson
+
 const store = require("./lib/store");
 const config = require("./lib/config");
 

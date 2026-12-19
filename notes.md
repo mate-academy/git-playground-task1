@@ -14,7 +14,5 @@ Things that look unintended:
 
 Your prediction was half right. I flagged the comment change, and I also reported the check.js message changes. They're cosmetic and look deliberate, so I don't see them as a problem.
 
-I haven't changed or committed anything.
-
 
 It caught that the comment change that I predicted, and that my message chnages were intentional.

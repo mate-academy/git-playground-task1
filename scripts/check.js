@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+// César was where
 // Lesson 1 check: confirms notes.md exists and isn't empty.
 // It doesn't judge the content — a reviewer does that.
 

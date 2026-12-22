@@ -4,6 +4,10 @@ const config = require("./lib/config");
 
 const [command, ...rest] = process.argv.slice(2);
 
+function formatNote(note) {
+  return `#${note.id}  ${note.text}`;
+}
+
 function main() {
   switch (command) {
     case "add": {
@@ -17,13 +21,13 @@ function main() {
       break;
     }
     case "list": {
-      const notes = store.all();
-      if (notes.length === 0) {
+      const items = store.all();
+      if (items.length === 0) {
         console.log("No notes yet. Add one with: notes add <text>");
         return;
       }
-      for (const note of notes) {
-        console.log(`#${note.id}  ${note.text}`);
+      for (const note of items) {
+        console.log(formatNote(note));
       }
       break;
     }

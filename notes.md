@@ -1,5 +1,4 @@
-1. added oneline comments in packages.json
-2. add calculatio.py
+My prediction is that Claude added oneline comments in packages.json and comment that already add calculatio.py
 
 ## Claude's summary
 
